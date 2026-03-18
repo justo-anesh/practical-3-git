@@ -1,2 +1,5 @@
 Adding a new line to my test file.
 fnal test
+Merging this new line into main
+Merging this new line into main
+Testing the merge
